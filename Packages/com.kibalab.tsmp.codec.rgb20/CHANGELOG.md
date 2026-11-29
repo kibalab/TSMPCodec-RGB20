@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.2.0-beta.1
+
+- Reuse the native frame buffer and enable block-grid rendering on the RGB20 prefab for eligible output dimensions.
+- Refresh the bundled Udon program and descriptor to match Core's codec fields.
+
 ## 2.1.0
 
 - Address payload symbols with integer block indices and share sampling logic with the diagnostic path.
